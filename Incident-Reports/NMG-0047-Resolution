@@ -1,0 +1,15 @@
+Jane's User Identity is in the Operations OU.
+Jane was assigned to the wrong OU, the Operations. As a Payroll Specialist, Jane belongs to HR OU. 
+Jane Cooper is currently a member of Operations-Users. Jane should be a member of HR-Users.
+
+Jane was assigned the wrong OU, hence the wrong scope of access.
+Moving Jane to HR-Users fixes the first issue. Then, she Jane needs to also be moved to HR security group.
+
+Ticket number: NMG-0047
+Affected user: Jane Cooper (jcooper@NMG.com)
+Issue reported: Unable to access HR shared resources. Desktop policies and mapped drives differ from teammates.
+Root cause: Jane was assigned the wrong OU, hence the wrong scope of access and security group. This situation leds to her being granted the wrong scope of access.
+Fix applied: Moved Jane to HR OU first, then assigned Jane to the correct security group, (HR security group).
+Verification: Reviewed the OU and Security Group Membes List and took screenshots.
+Date resolved: 12/25/2026
+Resolved by: IT New Hire - Maz E. Boroze
