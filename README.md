@@ -1,7 +1,7 @@
 # Basic Employee Onboarding (AD)(RBAC)
 
 ## Problem Statement
-* North Group, a rapidly growing fictional company, outsourced identity lifecycle management to a third-party MSP. As the organization expanded, IAM weaknesses emerged, including the absence of Role-Based Access Control (RBAC), inconsistent user provisioning, inadequate audit trails, and potential HIPAA compliance risks.
+* Northstar Medical Group, a rapidly growing fictional company, outsourced identity lifecycle management to a third-party MSP. As the organization expanded, IAM weaknesses emerged, including the absence of Role-Based Access Control (RBAC), inconsistent user provisioning, inadequate audit trails, and potential HIPAA compliance risks.
 
 ## Solution Overview
 * Developed an Active Directory employee onboarding workflow, implemented an RBAC matrix, and enforced least-privilege access based on job roles. 
