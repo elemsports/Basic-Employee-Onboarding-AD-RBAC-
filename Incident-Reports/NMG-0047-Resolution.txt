@@ -12,4 +12,4 @@ Root cause: Jane was assigned the wrong OU. This situation led to her being gran
 Fix applied: Moved Jane to HR OU first, then assigned Jane to the correct security group, (HR-Users).
 Verification: Reviewed the OU and Security Group Members List and took screenshots.
 Date resolved: 12/25/2026
-Resolved by: IT New Hire - Maz E. Boroze
+Resolved by: IT New Hire - Maz ESSO
