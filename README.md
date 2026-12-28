@@ -8,7 +8,7 @@
 * Simulated an access provisioning error through a mock service ticket to demonstrate access validation, corrective controls, and audit accountability.
 
 ## Video Walkthrough
-[Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
+https://www.loom.com/share/a07969946ee84964a9785a75ca0c93b6
 
 ## Tools Used
 * Windows Server
